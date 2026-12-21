@@ -150,3 +150,8 @@ vite.config.ts.timestamp-*
 
 # WorkBuddy 本地记忆，不进仓库
 .workbuddy
+
+# 商店物料：图片由 `npm run promo` 生成，随源码一起变，不进 git（可重跑即不需要历史）。
+# `store/listing.md` 是文案的真相源，必须进仓库，所以只忽略这两个子目录。
+store/screenshots/
+store/promo/
